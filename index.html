@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./stylesheets/index.css">
+    <title>Calculator-Website</title>
+</head>
+<body>
+    <!-- the starting body -->
+    <h1 id="message">Click a button to change me!</h1>
+    <button onclick="changeToHappy()">😆 Happy</button>
+    <button onclick="changeToExcited()">🎉 Excited</button>
+    <button onclick="changeToCool()">😎 Cool</button>
+    <button onclick="alert('Clicked')">Click me.</button>
+
+    <!-- end -->
+     <!-- calculator(start) -->
+    <div class="calculator">
+        <h1 class="function">⌨️Super function calculator</h1>
+        <div class="input-group">
+            <input type="number" id="num1" >
+            <span>and</span>
+            <input type="number" id="num2">
+        </div>
+    </div>
+    <div class="button">
+        <button onclick="showResult(add())">➕ Add</button>
+        <button onclick="showResult(subtract())">➖ Subtract</button>
+        <button onclick="showResult(multiply())">✖️ Multiply</button>
+        <button onclick="showResult(divide())">➗ Divide</button>
+        <button onclick="showResult(power())">💪 Power/Exponent</button>
+        <button onclick="showResult(average())">📶 Average</button>
+    </div>
+
+    <div class="special-function">
+        <h3>Special-Function</h3>
+        <button onclick="showResult(bigger())">🔍 Find Bigger</button>
+        <button onclick="showResult(smaller())">🔍 Find Smaller</button>
+        <button onclick="showResult(difference())">Difference</button>
+        <button onclick="showResult(percentage())">💯Percentage</button>
+    </div>
+
+    <div id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
